@@ -1,3 +1,4 @@
-[Documento de Arquitetura de Software](#)
-[Diagrama de Casos de Uso](#)
-[Diagrama de Classes](#)
+
+* [Documento de Arquitetura de Software](#)<br>
+* [Diagrama de Casos de Uso](#)<br>
+* [Diagrama de Classes](#)<br>
