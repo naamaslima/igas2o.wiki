@@ -24,4 +24,6 @@ Este documento trata da implementação do sistema iGás2O com base nos Requisit
 
 ### 2. Representação da Arquitetura
 
-![Arquitetura do Sistema](https://i.ibb.co/qr67CvH/arq.jpg)
+![Arquitetura do Sistema](https://i.ibb.co/4p5MnKH/arq.jpg)
+
+
