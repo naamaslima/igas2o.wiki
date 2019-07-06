@@ -24,6 +24,16 @@ Este documento trata da implementação do sistema iGás2O com base nos Requisit
 
 ### 2. Representação da Arquitetura
 
-![Arquitetura do Sistema](https://i.ibb.co/4p5MnKH/arq.jpg)
+![Arquitetura do Sistema](https://i.ibb.co/gFF0cbC/arq2.jpg)
+Como mostra a ilustração acima, a arquitetura segue um modelo tradicional onde existe uma comunicação entre as Aplicações e uma API Rest, e outra comunicação entre a API e Banco de Dados.
 
+### 3. Restrições de Arquitetura
+
+A construção da interface das aplicações Mobile e Web devem ser desenvolvidas com o framework Angular, que permite criar o front-end com uma qualidade e produtividade surpreendente!
+
+A API deve ser desenvolvida com o framework PHP Laravel, já que ele usa arquitetura MVC deixando o código limpo e ajuda a desenvolver aplicações seguras e robustas de forma ágil e eficiente.
+
+Para a persistência de dados será utilizado o PostgreSQL.
+
+ 
 
