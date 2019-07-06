@@ -17,3 +17,11 @@ Este documento tem como objetivo apresentar uma arquitetura para aplicativo que 
 **1.2 Escopo**
 
 Este documento trata da implementação do sistema iGás2O com base nos Requisitos Funcionais e diagrama de casos de uso.
+
+**1.3 Referências**
+
+**1.4 Visão Geral**
+
+### 2. Representação da Arquitetura
+
+![Arquitetura do Sistema](https://i.ibb.co/qr67CvH/arq.jpg)
