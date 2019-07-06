@@ -35,5 +35,9 @@ A API deve ser desenvolvida com o framework PHP Laravel, já que ele usa arquite
 
 Para a persistência de dados será utilizado o PostgreSQL.
 
+### 4. Visão de Casos de Uso
+![Caso de uso principal](https://i.ibb.co/JnMBxWy/casos-de-uso-i-G-s2-O-1.jpg)
+Os diagramas elaborados representam de forma abstrata os requisitos funcionais do sistema. As Figura acima apresenta o diagrama de caso de uso do sistema com os atores Cliente e Sistema, os quais por meio de desenhos simples, descrevem de maneira bem objetiva as funcionalidades do sistema e as interações dos usuários com elas.
+
  
 
