@@ -33,8 +33,6 @@ Representação da Arquitetura
 Restrição de Arquitetura
 Visão de Casos de Uso
 Visão de Implementação
-Tamanho e Desempenho
-Qualidade
 
 ### 2. Representação da Arquitetura
 
@@ -43,7 +41,7 @@ Como mostra a ilustração acima, a arquitetura segue um modelo tradicional onde
 
 ### 3. Restrições de Arquitetura
 
-A construção da interface das aplicações Mobile e Web devem ser desenvolvidas com o framework Angular, que permite criar o front-end com uma qualidade e produtividade surpreendente!
+A construção do aplicativo mobile deve ser desenvolvida com o framework Ionic, que permite criar aplicações multiplataforma com uma qualidade e produtividade surpreendente! A interface da aplicação web será construída com Angular, já que o Ionic utiliza o mesmo para criação da interface do aplicativo. 
 
 A API deve ser desenvolvida com o framework PHP Laravel, já que ele usa arquitetura MVC deixando o código limpo e ajuda a desenvolver aplicações seguras e robustas de forma ágil e eficiente.
 
@@ -53,16 +51,19 @@ Para a persistência de dados será utilizado o PostgreSQL.
 ![Caso de uso principal](https://i.ibb.co/JnMBxWy/casos-de-uso-i-G-s2-O-1.jpg)
 Os diagramas elaborados representam de forma abstrata os requisitos funcionais do sistema. As Figura acima apresenta o diagrama de caso de uso do sistema com os atores Cliente e Sistema, os quais por meio de desenhos simples, descrevem de maneira bem objetiva as funcionalidades do sistema e as interações dos usuários com elas.
 
-**Protótipos**
+**Protótipo**
+É possivel observar o protótipo visual que foi criado para identificar as necessidades de interface e interação com o aplicativo. Tem como objetivo representar as funcionalidades do sistema de forma geral.
+
 ![Prototipo_1](https://i.ibb.co/sRnpQPP/Slide3.jpg)
 ![Prototipo_2](https://i.ibb.co/fMMtBVG/Slide4.jpg)
 ![Prototipo_3](https://i.ibb.co/BTP9W6x/Slide5.jpg)
 ![Prototipo_4](https://i.ibb.co/RTSm9H3/Slide6.jpg)
 
 ### 5. Visão de Implementação
+![Implantação](https://i.ibb.co/HFsQKGS/Diagrama-implanta-o.jpg)
 
-### 6. Tamanho e Desempenho
+A arquitetura envolve os aplicativos disponibilizados nas plataformas Android, iOS e Navegadores WEB, além do servidor de aplicações e um banco de dados para armazenamento das informações.
 
-### 7. Qualidade
+Para a implantação da API e Banco de dados, pode-se utilizar um servidor com CPanel, este é bem simples e fácil de utilizar.
 
 
