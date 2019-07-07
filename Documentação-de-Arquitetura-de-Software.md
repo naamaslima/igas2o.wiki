@@ -18,9 +18,23 @@ Este documento tem como objetivo apresentar uma arquitetura para aplicativo que 
 
 Este documento trata da implementação do sistema iGás2O com base nos Requisitos Funcionais e diagrama de casos de uso.
 
+O usuário pode solicitar gás ou água através do aplicativo, onde internamente o pedido será direcionado para o depósito parceiro mais próximo da localidade. O cliente pode acompanhar a rota para entrega do pedido, pagar online e receber notificações.	
+
+Uma interface web servirá como modulo administrativo para emissão de relatórios e gerenciamento de fornecedores.				
+
 **1.3 Referências**
 
 **1.4 Visão Geral**
+
+Esse documento está dividido nas seguintes seções:
+
+Introdução
+Representação da Arquitetura
+Restrição de Arquitetura
+Visão de Casos de Uso
+Visão de Implementação
+Tamanho e Desempenho
+Qualidade
 
 ### 2. Representação da Arquitetura
 
@@ -39,5 +53,16 @@ Para a persistência de dados será utilizado o PostgreSQL.
 ![Caso de uso principal](https://i.ibb.co/JnMBxWy/casos-de-uso-i-G-s2-O-1.jpg)
 Os diagramas elaborados representam de forma abstrata os requisitos funcionais do sistema. As Figura acima apresenta o diagrama de caso de uso do sistema com os atores Cliente e Sistema, os quais por meio de desenhos simples, descrevem de maneira bem objetiva as funcionalidades do sistema e as interações dos usuários com elas.
 
- 
+**Protótipos**
+![Prototipo_1](https://i.ibb.co/sRnpQPP/Slide3.jpg)
+![Prototipo_2](https://i.ibb.co/fMMtBVG/Slide4.jpg)
+![Prototipo_3](https://i.ibb.co/BTP9W6x/Slide5.jpg)
+![Prototipo_4](https://i.ibb.co/RTSm9H3/Slide6.jpg)
+
+### 5. Visão de Implementação
+
+### 6. Tamanho e Desempenho
+
+### 7. Qualidade
+
 
