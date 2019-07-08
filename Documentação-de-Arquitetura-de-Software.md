@@ -26,9 +26,7 @@ O usuário pode solicitar gás ou água através do aplicativo, onde internament
 
 Este módulo contém implementações de especificações administrativas para emissão de relatórios e gerenciamento de fornecedores que facilitem tratamento de sessões de usuário e suas requisições.				
 
-**1.3 Referências**
-
-**1.4 Visão Geral**
+**1.3 Visão Geral**
 
 Esse documento está dividido nas seguintes seções:
 
