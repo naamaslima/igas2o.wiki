@@ -45,7 +45,8 @@ Como mostra a ilustração acima, a arquitetura segue um modelo tradicional onde
 
 ### 3. Restrições de Arquitetura
 
-A construção do aplicativo mobile deve ser desenvolvida com o framework Ionic, que permite criar aplicações multiplataforma com uma qualidade e produtividade surpreendente! A interface da aplicação web será construída com Angular, já que o Ionic utiliza o mesmo para criação da interface do aplicativo. 
+Existem algumas restrições de requisito e de sistema principais que têm uma relação significativa com a arquitetura.
+A construção do aplicativo mobile deve ser desenvolvida com o framework Ionic, que permite criar aplicações multiplataforma. A interface da aplicação web será construída com Angular, já que o Ionic utiliza o mesmo para criação da interface do aplicativo. 
 
 A API deve ser desenvolvida com o framework PHP Laravel, já que ele usa arquitetura MVC deixando o código limpo e ajuda a desenvolver aplicações seguras e robustas de forma ágil e eficiente.
 
