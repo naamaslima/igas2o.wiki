@@ -60,6 +60,7 @@ Existem algumas restrições de requisito e de sistema principais que têm uma r
 Os diagramas elaborados representam de forma abstrata os requisitos funcionais do sistema. As Figura acima apresenta o diagrama de caso de uso do sistema com os atores Cliente e Sistema, os quais por meio de desenhos simples, descrevem de maneira bem objetiva as funcionalidades do sistema e as interações dos usuários com elas.
 
 **Protótipo**
+
 É possivel observar o protótipo visual que foi criado para identificar as necessidades de interface e interação com o aplicativo. Tem como objetivo representar as funcionalidades do sistema de forma geral.
 
 ![Prototipo_1](https://i.ibb.co/sRnpQPP/Slide3.jpg)
