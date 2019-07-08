@@ -22,7 +22,7 @@ Este documento trata da implementação do sistema iGás2O com base nos Requisit
 
 O usuário pode solicitar gás ou água através do aplicativo, onde internamente o pedido será direcionado para o depósito parceiro mais próximo da localidade. O cliente pode acompanhar a rota para entrega do pedido, pagar online e receber notificações.	
 
-***1.2.1 Módulo Web***
+***1.2.2 Módulo Web***
 
 Este módulo contém implementações de especificações administrativas para emissão de relatórios e gerenciamento de fornecedores que facilitem tratamento de sessões de usuário e suas requisições.				
 
