@@ -8,7 +8,7 @@ Data         |Versão        |Descrição | Autor
 06/07/2019   |1.0           |Documento Inicial| Naamã Lima
 
 ### 1. Introdução
-Este documento apresenta a arquitetura proposta para desenvolvimento do aplicativo mobile iGás2O. A arquitetura é apresentada através de um conjunto de visões que juntas visam cobrir os principais aspectos técnicos relativos ao desenvolvimento e implantação do sistema em questão. O objetivo é capturar e comunicar as principais decisões tomadas com relação à arquitetura do sistema. 
+Este documento apresenta a arquitetura proposta para desenvolvimento do aplicativo mobile e sistema Web iGás2O. A arquitetura é apresentada através de um conjunto de visões que juntas visam cobrir os principais aspectos técnicos relativos ao desenvolvimento e implantação do sistema em questão. O objetivo é capturar e comunicar as principais decisões tomadas com relação à arquitetura do sistema. 
 
 **1.1 Objetivo**
 
