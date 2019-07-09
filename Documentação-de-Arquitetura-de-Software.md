@@ -3,9 +3,9 @@
 
 ### Histórico de Revisão
 
-Data         |Versão        |Descrição | Autor
+Data         |Versão        |Descrição | Autores
 -------------|--------------|----------|-------
-06/07/2019   |1.0           |Documento Inicial| Naamã Lima
+06/07/2019   |1.0           |Documento Inicial| Naamã Lima, Augusto Félix, Raul Louiz, Ricardo Rivelino
 
 ### 1. Introdução
 Este documento apresenta a arquitetura proposta para desenvolvimento do aplicativo mobile e sistema Web iGás2O. A arquitetura é apresentada através de um conjunto de visões que juntas visam cobrir os principais aspectos técnicos relativos ao desenvolvimento e implantação do sistema em questão. O objetivo é capturar e comunicar as principais decisões tomadas com relação à arquitetura do sistema. 
@@ -30,11 +30,11 @@ Este módulo contém implementações de especificações administrativas para e
 
 Esse documento está dividido nas seguintes seções:
 
-Introdução
-Representação da Arquitetura
-Restrição de Arquitetura
-Visão de Casos de Uso
-Visão de Implementação
+* Introdução
+* Representação da Arquitetura
+* Restrição de Arquitetura
+* Visão de Casos de Uso
+* Visão de Implementação
 
 ### 2. Representação da Arquitetura
 
